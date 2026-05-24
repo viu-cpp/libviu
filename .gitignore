@@ -1,0 +1,104 @@
+# Build directories
+build/
+build-*/
+out/
+cmake-build-*/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+_deps/
+*.cmake
+!cmake/viuConfig.cmake.in
+
+# Compile commands (clangd, etc.)
+compile_commands.json
+.cache/
+
+# Compiled object files
+*.o
+*.obj
+*.ko
+*.elf
+
+# Static / shared libraries
+*.a
+*.la
+*.lo
+*.lib
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.bin
+
+# Debug symbols
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+\#*\#
+.#*
+*.kate-swp
+
+# CLion
+cmake-build-debug/
+cmake-build-release/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+.directory
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# clangd
+.clangd/
+
+# Sanitizer / profiling output
+*.profraw
+*.profdata
+callgrind.out.*
+massif.out.*
+
+# Coverage
+*.gcno
+*.gcda
+*.gcov
+lcov.info
+coverage/
+
+# Packaging
+*.tar.gz
+*.zip
+*.deb
+*.rpm
+_CPack_Packages/
+CPackConfig.cmake
+CPackSourceConfig.cmake
